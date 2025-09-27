@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- SEO & Accessibility -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Full-Stack Developer Portfolio - Projects, Experience, and Skills" />
+    <meta name="author" content="Jane Doe (data-driven)" />
+    <title>Portfolio</title>
+    <!-- Title is updated by app.js -->
+
+    <!-- Favicon placeholders -->
+    <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- External Library CDN: ScrollReveal for enhanced animations -->
+    <script src="https://unpkg.com/scrollreveal@4.0.9/dist/scrollreveal.min.js"></script>
+
+    <!-- Simple icon setup (using inline SVG) -->
+    <style>
+      /* CSS dasar untuk ikon (digunakan sebagai fallback) */
+      .icon {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        vertical-align: -0.125em;
+        fill: currentColor;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- 1. Header & Navigation -->
+    <header class="header" id="header">
+      <div class="container nav-content">
+        <div class="logo">
+          <a href="#hero" id="logo-text">LOGO.</a>
+        </div>
+        <!-- Desktop Navigation -->
+        <nav class="nav-links" id="nav-links" aria-label="Main Navigation">
+          <!-- Links dynamically loaded by app.js -->
+        </nav>
+        <!-- Mobile Menu Toggle -->
+        <button class="menu-toggle" id="menu-toggle" aria-controls="mobile-menu" aria-expanded="false" aria-label="Toggle Navigation">
+          &#9776;
+          <!-- Hamburger icon -->
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-labelledby="logo-text">
+      <button class="menu-close-btn" id="menu-close-btn" aria-label="Close Navigation">&#x2715;</button>
+      <ul class="nav-links-mobile" id="nav-links-mobile">
+        <!-- Mobile links dynamically loaded by app.js -->
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <main id="main">
+      <!-- 2. Hero Section -->
+      <section id="hero" class="hero container">
+        <!-- Content dynamically loaded by app.js (elements will be targeted by ScrollReveal) -->
+      </section>
+
+      <!-- 3. About Section -->
+      <section id="about" class="section-padding section-about">
+        <div class="container">
+          <h2 class="reveal-left">Tentang Saya</h2>
+          <div class="about-grid" id="about-content">
+            <div class="about-bio">
+              <p>Loading bio...</p>
+            </div>
+            <div class="about-stats">
+              <div class="stats-grid">
+                <!-- Stats dynamically loaded by app.js (elements use reveal-scale-up) -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Projects Section -->
+      <section id="projects" class="section-padding section-projects">
+        <div class="container">
+          <h2 class="reveal-left">Proyek Unggulan</h2>
+          <div class="projects-grid" id="projects-grid">
+            <!-- Project cards dynamically loaded by app.js (elements use reveal-slide-up) -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Experience/Education Section -->
+      <section id="experience" class="section-padding section-experience">
+        <div class="container">
+          <h2 class="reveal-left">Pengalaman & Riwayat</h2>
+          <div class="timeline" id="timeline">
+            <!-- Timeline items dynamically loaded by app.js (elements use reveal-slide-up) -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Skills Section -->
+      <section id="skills" class="section-padding section-skills">
+        <div class="container">
+          <h2 class="text-center reveal-left">Keterampilan Inti</h2>
+          <div class="skills-grid" id="skills-grid">
+            <!-- Skill chips dynamically loaded by app.js (elements use reveal-scale-up) -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contact Section -->
+      <section id="contact" class="section-padding section-contact">
+        <div class="container">
+          <h2 class="reveal-left">Hubungi Saya</h2>
+          <div class="contact-grid">
+            <!-- Contact Info (left column) -->
+            <div class="contact-info">
+              <h3>Informasi Kontak</h3>
+              <div id="contact-info-details">
+                <!-- Email, Phone, Socials loaded by app.js -->
+              </div>
+            </div>
+
+            <!-- Contact Form (right column) -->
+            <div class="contact-form">
+              <h3>Kirim Pesan Cepat</h3>
+              <!-- Form uses mailto: action -->
+              <form id="contact-form" method="post">
+                <input type="text" name="name" placeholder="Nama Anda" required />
+                <input type="email" name="email" placeholder="Email Anda" required />
+                <textarea name="message" placeholder="Pesan Anda" required></textarea>
+                <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 8. Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <p id="footer-text"><!-- Copyright dynamically loaded by app.js --></p>
+        <div class="footer-social-links" id="footer-social-links">
+          <!-- Social links dynamically loaded by app.js -->
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript Link -->
+    <script src="app.js"></script>
+  </body>
+</html>

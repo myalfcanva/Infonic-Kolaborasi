@@ -1,0 +1,98 @@
+{
+  "site": {
+    "title": "Jane Doe - Portfolio Modern",
+    "description": "Full-Stack Developer | Innovator | Problem Solver",
+    "accentColor": "#059669"
+  },
+  "hero": {
+    "name": "Jane Doe",
+    "tagline": "Full-Stack Developer crafting scalable and user-centric applications with a focus on clean code and robust architecture.",
+    "profileImage": "assets/profile.jpg",
+    "cta": [
+      { "text": "Lihat Proyek", "href": "#projects" },
+      { "text": "Hubungi Saya", "href": "#contact" }
+    ]
+  },
+  "about": {
+    "bio": "Saya adalah seorang Pengembang Full-Stack yang bersemangat dengan pengalaman 5 tahun membangun solusi web modern di berbagai industri, mulai dari fintech hingga e-commerce. Fokus saya adalah menulis kode yang bersih, efisien, dan menjembatani kesenjangan antara desain dan fungsionalitas untuk memberikan pengalaman pengguna yang luar biasa. Saya ahli dalam MERN stack dan selalu mengikuti tren teknologi terbaru.",
+    "stats": [
+      { "label": "Proyek Selesai", "value": 35 },
+      { "label": "Tahun Pengalaman", "value": 5 },
+      { "label": "Baris Kode", "value": "100k+" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "p1",
+      "title": "Quantum CRM Suite",
+      "description": "Sistem manajemen hubungan pelanggan komprehensif yang dirancang untuk bisnis kecil hingga menengah. Menampilkan visualisasi data real-time dan pelaporan otomatis yang elegan.",
+      "thumbnail": "assets/projects/p1.jpg",
+      "tech": ["Node.js", "Express", "MongoDB", "Vanilla JS", "HTML", "CSS"],
+      "liveUrl": "https://quantum-crm.example.com",
+      "repoUrl": "https://github.com/janedoe/quantum-crm"
+    },
+    {
+      "id": "p2",
+      "title": "E-Commerce Microservice",
+      "description": "Membangun layanan katalog produk yang dapat diskalakan menggunakan arsitektur microservices. Berfokus pada ketersediaan tinggi dan latensi rendah untuk kinerja maksimal.",
+      "thumbnail": "assets/projects/p2.jpg",
+      "tech": ["Python", "Flask", "PostgreSQL", "Docker", "AWS"],
+      "liveUrl": "",
+      "repoUrl": "https://github.com/janedoe/ecommerce-microservice"
+    },
+    {
+      "id": "p3",
+      "title": "Aplikasi Chat Realtime",
+      "description": "Platform pesan instan yang dibangun di atas WebSockets, menampilkan enkripsi ujung ke ujung dan notifikasi push instan.",
+      "thumbnail": "assets/projects/p3.jpg",
+      "tech": ["React", "Socket.io", "TypeScript", "Tailwind CSS"],
+      "liveUrl": "https://realtime-chat.example.com",
+      "repoUrl": "https://github.com/janedoe/realtime-chat-app"
+    }
+  ],
+  "experience": [
+    {
+      "company": "Tech Innovators Inc.",
+      "role": "Senior Full-Stack Developer",
+      "start": "2022-01",
+      "end": "Present",
+      "summary": "Memimpin desain arsitektur dan pengembangan tiga produk SaaS inti, menghasilkan peningkatan retensi pelanggan sebesar 30% dan peningkatan kinerja backend sebesar 40%.",
+      "logo": "assets/company/ti.png"
+    },
+    {
+      "company": "Web Solutions Co.",
+      "role": "Frontend Developer",
+      "start": "2019-07",
+      "end": "2021-12",
+      "summary": "Berfokus pada pembuatan komponen UI yang responsif dan dapat diakses untuk aplikasi web yang berhadapan langsung dengan publik dengan lalu lintas tinggi, menggunakan Vanilla JS modern.",
+      "logo": "assets/company/ws.png"
+    },
+    {
+      "company": "University of Tech",
+      "role": "Asisten Pengajar - Pengembangan Web",
+      "start": "2018-09",
+      "end": "2019-05",
+      "summary": "Membantu mahasiswa dalam mempelajari konsep inti HTML, CSS, dan JavaScript serta praktik terbaik pengembangan proyek, membimbing lebih dari 100 siswa.",
+      "logo": "assets/company/uot.png"
+    }
+  ],
+  "skills": [
+    { "name": "JavaScript (ES6+)", "level": 95 },
+    { "name": "Node.js & Express", "level": 85 },
+    { "name": "React & Hooks", "level": 90 },
+    { "name": "HTML5 & CSS3 (Advanced)", "level": 98 },
+    { "name": "TypeScript", "level": 78 },
+    { "name": "Cloud (AWS/GCP)", "level": 70 },
+    { "name": "Git & CI/CD", "level": 92 },
+    { "name": "MongoDB & PostgreSQL", "level": 80 }
+  ],
+  "contact": {
+    "email": "jane.doe@example.com",
+    "phone": "+1 (555) 123-4567",
+    "social": [
+      { "name": "GitHub", "url": "https://github.com/janedoe", "icon": "github" },
+      { "name": "LinkedIn", "url": "https://linkedin.com/in/janedoe", "icon": "linkedin" },
+      { "name": "Twitter", "url": "https://twitter.com/janedoe_dev", "icon": "twitter" }
+    ]
+  }
+}
